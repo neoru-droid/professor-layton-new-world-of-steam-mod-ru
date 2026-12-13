@@ -22,7 +22,7 @@
 ### 2. Стартовый сейв (`Slot1.sav`)
 - Чистый старт в аэропорту Стим-Байсона сразу после пролога и обучения (`500` монет подсказок, `0` пикаратов, `0` решённых загадок).
 - Проверено на разных профилях `SteamID64`: сейв не привязан к аккаунту.
-- Скопируй `Slot1.sav` в `%USERPROFILE%\AppData\LocalLow\LEVEL5 Inc_\Professor Layton and the New World of Steam\Remote\Users\<твой SteamID64>\` и загрузи слот `Layton` через «Продолжить -> Загрузить».
+- Закрой игру, нажми `Win+R` и открой `%USERPROFILE%\AppData\LocalLow\LEVEL5 Inc_\Professor Layton and the New World of Steam\Remote\Users\<твой SteamID64>\` (если папки ещё нет, создай её или один раз сохранись в игре), сделай копию своих файлов, скопируй туда `Slot1.sav` и загрузи слот `Layton` через «Продолжить -> Загрузить».
 
 ## Мод-меню «Полевой саквояж Профессора» (v1.0)
 
